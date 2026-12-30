@@ -1,4 +1,17 @@
-# PulseWave: Bluetooth Heart-Rate and SpO2 Monitor with Smart Alerts and Live Phone Logging
+# 🫀 PulseWave: Bluetooth Heart-Rate and SpO2 Monitor with Smart Alerts and Live Phone Logging
+
+![DOMAIN](https://img.shields.io/badge/DOMAIN-EMBEDDED%20SYSTEMS-009688?style=for-the-badge&labelColor=2b2b2b)
+![CONTROLLER](https://img.shields.io/badge/CONTROLLER-LPC2148%20ARM7-1976d2?style=for-the-badge&labelColor=2b2b2b)
+![LANGUAGE](https://img.shields.io/badge/LANGUAGE-EMBEDDED%20C-2e7d32?style=for-the-badge&labelColor=2b2b2b)
+<br>
+![SENSOR](https://img.shields.io/badge/SENSOR-MAX30102%20HR%20%26%20SPO2-ef6c00?style=for-the-badge&labelColor=2b2b2b)
+![DISPLAY](https://img.shields.io/badge/DISPLAY-SSD1306%20OLED-00838f?style=for-the-badge&labelColor=2b2b2b)
+![IDE](https://img.shields.io/badge/IDE-KEIL%20UVISION-f9a825?style=for-the-badge&labelColor=2b2b2b)
+<br>
+![INTERFACES](https://img.shields.io/badge/INTERFACES-I2C%20%7C%20SPI%20%7C%20UART0-283593?style=for-the-badge&labelColor=2b2b2b)
+![INTERRUPT](https://img.shields.io/badge/INTERRUPT-EINT0-6a1b9a?style=for-the-badge&labelColor=2b2b2b)
+![INPUT](https://img.shields.io/badge/INPUT-4X4%20KEYPAD-d81b60?style=for-the-badge&labelColor=2b2b2b)
+![ALERT](https://img.shields.io/badge/ALERT-BUZZER%20%26%20LED-c62828?style=for-the-badge&labelColor=2b2b2b)
 
 > **Disclaimer:** Educational prototype only; not a certified medical device.
 
