@@ -84,6 +84,12 @@ Each reading is checked for validity first. Only valid readings are compared wit
 | **Android phone with Serial Bluetooth Terminal** | Live display of received lines and a text log file on the phone |
 | **Regulated power supply** | Power for the controller and peripherals |
 
+### Block Diagram
+
+ ![System Block Diagram](Docs/block_diagram.PNG)
+
+ ---
+
 ### Block Diagram Connections
 
 The MAX30102 and the SSD1306 OLED share a single I²C bus on the LPC2148 (SCL and SDA). The LPC2148 is the only master and the two devices are slaves at different addresses: `0x57` for the MAX30102 and `0x3C` for the OLED. The EINT0 switch is wired to the external interrupt input (`P0.16`), the 4×4 keypad and the buzzer/LED to general-purpose I/O pins, and the AT25LC512 EEPROM to the SPI interface. The HC-05 connects to UART0, with `TXD0` of the LPC2148 going to HC-05 `RXD` and HC-05 `TXD` going to `RXD0`. The on-chip RTC keeps the date and time. The HC-05 pairs with an Android phone running Serial Bluetooth Terminal, which shows the received lines and saves them to a text log file.
