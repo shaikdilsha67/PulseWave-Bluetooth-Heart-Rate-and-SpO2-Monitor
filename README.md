@@ -86,7 +86,7 @@ Each reading is checked for validity first. Only valid readings are compared wit
 
 ### Block Diagram
 
- ![System Block Diagram](Docs/block_diagram.PNG)
+ ![System Block Diagram](Docs/block_diagram.png)
 
  ---
 
