@@ -83,6 +83,7 @@ Each reading is checked for validity first. Only valid readings are compared wit
 | **HC-05 Bluetooth module** | Wireless serial link to the phone (UART0) |
 | **Android phone with Serial Bluetooth Terminal** | Live display of received lines and a text log file on the phone |
 | **Regulated power supply** | Power for the controller and peripherals |
+---
 
 ### Block Diagram
 
