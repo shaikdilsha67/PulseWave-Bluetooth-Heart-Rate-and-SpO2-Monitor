@@ -422,6 +422,9 @@ These are illustrative values, not real patient measurements.
 
 PulseWave combines the LPC2148, MAX30102, SSD1306 OLED, HC-05, AT25LC512 SPI EEPROM, 4×4 keypad, EINT0 switch, RTC, and buzzer/LED into a compact pulse oximeter and heart-rate monitor with wireless output. It measures heart rate and SpO2, validates each reading, shows the values with a clear status, and alerts the user when a reading is `LOW` or `HIGH`. A keypad menu, opened through an external interrupt, lets the user change the set points stored in the EEPROM and set the RTC hour, minute, second, date, month, year, and day, with an Enter key to accept each value and a Backspace key to correct mistakes. The readings are sent over Bluetooth to Serial Bluetooth Terminal, where they are viewed live and saved in a text log file. The design is simple, modular, and affordable, and it provides a practical base for further healthcare IoT work.
 
+## Hardware outputs
+ ![System Block Diagram](Docs/Components_imege.jpg.jpeg)
+
 ---
 
 ## Abbreviations
