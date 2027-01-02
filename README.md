@@ -424,7 +424,7 @@ PulseWave combines the LPC2148, MAX30102, SSD1306 OLED, HC-05, AT25LC512 SPI EEP
 
 ## Hardware outputs
  ![System Block Diagram](Docs/Components_imege.jpg.jpeg)
-  ![System Block Diagram](Docs/Components_imege.jpeg)
+ ![System Block Diagram](Docs/imege.jpeg)
 
 ---
 
